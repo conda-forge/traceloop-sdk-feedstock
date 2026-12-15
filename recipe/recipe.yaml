@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: traceloop-sdk
-  version: "0.64.0"
+  version: "0.64.1"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/traceloop_sdk-${{ version }}.tar.gz
-  sha256: d6b8dd396cda7fd8b2f1c71c52737f22b1ea77b33197c84938a42bd558db5179
+  sha256: 85d08dcf5cd720b52afc7e0c5cff610118e4c56d3a6423d559f111c4a7dda499
 
 build:
   number: 0
